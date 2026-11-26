@@ -44,7 +44,7 @@ class TestPortalSaleContact(TransactionCase):
                     "name": "John Doe",
                     "login": "john.doe@example.com",
                     "partner_id": cls.contact_person.id,
-                    "group_ids": [(6, 0, [cls.env.ref("base.group_portal").id])],
+                    "groups_id": [(6, 0, [cls.env.ref("base.group_portal").id])],
                 }
             )
         )
@@ -103,7 +103,7 @@ class TestPortalSaleContact(TransactionCase):
                     "name": "Jane Smith",
                     "login": "jane.smith@example.com",
                     "partner_id": self.other_contact.id,
-                    "group_ids": [(6, 0, [self.env.ref("base.group_portal").id])],
+                    "groups_id": [(6, 0, [self.env.ref("base.group_portal").id])],
                 }
             )
         )

@@ -69,6 +69,7 @@ class TestSalePartnerSaleContact(TransactionCase):
                 "name": "Test Product",
                 "list_price": 100.0,
                 "type": "consu",
+                "invoice_policy": "order",
             }
         )
 
